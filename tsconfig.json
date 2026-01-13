@@ -1,0 +1,17 @@
+{
+  "compilerOptions": {
+    "target": "ES2020", // or "ESNext" if you're using ES modules
+    "module": "commonjs", // or "ESNext" if you're using ES modules
+    "outDir": "./dist", // Output folder for compiled files
+    "rootDir": "./src",
+    "esModuleInterop": true, // Allows default import of CommonJS modules
+    "skipLibCheck": true, // Skips type checking of declaration files
+    "forceConsistentCasingInFileNames": true, // Ensures consistent file naming
+    "jsx": "react-jsx" // Or "react" for older versions of React
+  },
+  "include": [
+    "src/**/*.ts",
+    "server.ts" // Ensure server.ts is included for compilation
+  ], // Adjust this if your TypeScript files are in a different folder
+  "exclude": ["node_modules"] // Excludes the node_modules folder
+}
